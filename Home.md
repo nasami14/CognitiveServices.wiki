@@ -7,3 +7,4 @@ In this tutorial I am  going to integrate two of the cognitive services that I h
 ### 1. Custom Vision Service
 We create new custom vision service using Azure subscription. My location is still going to be set to south central US. Im going to keep using my existing research group and I am going to create was a service has been deployed. 
 
+![](https://www.dropbox.com/home/CustomVisionImages?preview=Adding_tags_and_pictures.png)
